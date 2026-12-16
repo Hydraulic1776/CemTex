@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-16T04:53:50.704748+00:00",
+  "generated_at": "2026-12-16T20:05:31.637168+00:00",
   "article_count": 100,
-  "high_priority_count": 8,
-  "data_center_count": 46,
-  "industrial_expansion_count": 31,
+  "high_priority_count": 10,
+  "data_center_count": 44,
+  "industrial_expansion_count": 35,
   "articles": [
     {
       "title": "From tractor radiators to data center cooling: Samsung plans a major overhaul of century-old temperature control manufacturer Modine, investing $14.5 billion in AI liquid cooling. - Moomoo",
@@ -26,14 +26,24 @@
       "matched_query": "\"liquid cooling\" data center"
     },
     {
-      "title": "Samsung bets $14.5 billion on AI data center cooling with Modexus acquisition - The American Bazaar",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcmZkXzJWY3lQYW01REFqSUhIbDg5RHdLcXJpSXRoS2lfOVhYUEIzRXBmVXhGQjJJQjVqem5Od3lVSFlSQlYwRVRMd0l5MzFHWDd3akdkTnkxYTZveHg3T1FLLWpEZndjUG1sQ2VJQ1lGOXppTkxrWWhvVTlOTHhDY3FwOFI3MXZ0R3FBTUQ4MllqT29ZVUhkMV9vUElwanZaSmIxZWd3?oc=5",
-      "source": "The American Bazaar",
-      "published_at": "2026-12-09T17:34:33+00:00",
+      "title": "Samsung adds air and liquid cooling tech to its portfolio - Electronics360",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObDlQaUtmeEZ2VnZnOHRrd1MzQXZQT0NsVnFnWndRUzhVWGpfeXUydV9sSjNKdjNoTXEyRXloTnBuMFN4akNyS1NPM3pDRkV5VzgyT3htTjFyZ1JVYXVOVzhGWmJjakFnY29JVGxSRFdwcUtmTl8xMDlhLTAwUTRfT1h2OWtRc3hnWHU2QnRWWUVhbXAyMGtreml3N2lhMjN5YS1GUWE5UGpWRzYtTUE?oc=5",
+      "source": "Electronics360",
+      "published_at": "2026-12-16T16:34:00+00:00",
       "category": "Data Centers",
-      "score": 92,
+      "score": 87,
       "sales_angle": "Investigate cooling-system OEMs, mechanical contractors and operators for hose, fittings, couplings, seals and other fluid-handling requirements.",
       "matched_query": "\"liquid cooling\" data center"
+    },
+    {
+      "title": "Ecolab Launches Premier Liquid Cooling Ecosystem to Shape the Industry’s Most Efficient AI Infrastructure - Ecolab",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPbmNxUFRMNWpNMm9uQjVQbmxfT0F1MFpyVVNwRnhLTzR0S3NUSUxUN0J1WEU2SjZJN0NUVXJhcDAwdG5pYmpYS0NxNUpVUHpvWjM1SHFDaXNnNkFZd0pEN05fNGxfcGlONUNJb1cwbEdNa0p1aVdicWczbGFYNktzektiTE9WaHpPaHBTM2ktclRsbTNVN1I1Z1Vna1FHUVZMdHBNYWJSUC0xYzZvQ1Z0WnNpa01GWkpPazlpZDNmTUpiNDU1TEUxNi1GYmdCX011TVNDTTVCNUUxSU9ZTTdzNHZabVlpZw?oc=5",
+      "source": "Ecolab",
+      "published_at": "2026-12-16T16:21:09+00:00",
+      "category": "Data Centers",
+      "score": 87,
+      "sales_angle": "Investigate cooling-system OEMs, mechanical contractors and operators for hose, fittings, couplings, seals and other fluid-handling requirements.",
+      "matched_query": "\"data center\" cooling"
     },
     {
       "title": "ZutaCore raises $125M in Series C for two-phase liquid cooling - Refindustry",
@@ -86,6 +96,16 @@
       "matched_query": "\"data center\" construction"
     },
     {
+      "title": "JMF Copper Technologies, Inc. to establish copper manufacturing facility in Bowling Green with $81.2 million investment - WNKY",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNckJ1R3pRR1U0c1FwVVZnN2VaVndyZHlGQkt2Vm5NN2ZfdGxYWEliUXhndFo4ZlozMGh3TUEzeVNMQ2M5ektVRUdKWXNNVVo4WXNVNDZOU0IwbzI3allIZkxCY1RfZm45bkJWenlWWVAzSVdCRTExUXpIQU5kUE1HQ216OFdCY24xT2N1dDVtV3VoZE56ZkVMaU0yWmwtajlBdlJtckJzVzk3TGl4Z0JPQXVmYTlfUi1jNWw4QkNtRloxanhkQ2JmV3pRVkprOWZwamZfRw?oc=5",
+      "source": "WNKY",
+      "published_at": "2026-12-10T18:23:25+00:00",
+      "category": "Industrial Expansion",
+      "score": 80,
+      "sales_angle": "Identify the plant owner, EPC/contractor and maintenance team, then evaluate new OEM, MRO, hose, fitting and fluid-transfer demand.",
+      "matched_query": "\"new manufacturing facility\""
+    },
+    {
       "title": "State Data Center Electricity Taxes Could Circuit $13.6 Billion Back to Communities - Institute on Taxation and Economic Policy",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1xcUI4SG02SFdlcHZaOWdXNnVZR0tjU0ZNX0JWR1ZwWU5SQjZ4MDdMdC1Pd3Z4Wi0wR0hEOEsxTVpERWdVMk55OTJRZG96Yms2M3BrN21NVTBJSFJ4SlI3NQ?oc=5",
       "source": "Institute on Taxation and Economic Policy",
@@ -126,16 +146,6 @@
       "matched_query": "\"LNG project\""
     },
     {
-      "title": "Data Center Expansion Outpaces Monitoring, Survey Finds - Data Center Knowledge",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNnBMbWZvQ2xpN2VRT01BUlB4dEExbDh4ZlFOb2p4WWp5RzMteVlpdVAzczVyaF9NaDFNWkRFYi1UVzZyYVlnZlpxQ01FT2pXQW9OeDFoS3pZbS1QOWNZR0lxZVAzTE5reDJXby05WjRscWxmSFZ3Y3k3LWhJRmZrazhDT2dkNUV1V0J1aXBfSHF1Mkd1N3QtU0wzTWRMTU0?oc=5",
-      "source": "Data Center Knowledge",
-      "published_at": "2026-12-11T17:35:32+00:00",
-      "category": "Data Centers",
-      "score": 77,
-      "sales_angle": "Investigate cooling-system OEMs, mechanical contractors and operators for hose, fittings, couplings, seals and other fluid-handling requirements.",
-      "matched_query": "\"liquid cooling\" data center"
-    },
-    {
       "title": "Missouri bill would halt data center construction statewide until 2030 - KMBC",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNazg0bUpUTmd6UzZ3UlJGM3NJbXhYYXJEUkZaTjFrNjVCa2FfS1ZpOHNDTmI1ZENoZ3RiUUdaR2ZncGZLWHY5UDBrXzV1MmFrbGNTUGF4MFRYSWkwMmVxVnhwVjItanlNUDNqZHFVTFdKLWFWdkpHanV0TlVrM3h4MXZKWnFrUWhXenVNR0loVlk4X015UXJtQkJjWjFNRGIxekY3UA?oc=5",
       "source": "KMBC",
@@ -166,6 +176,16 @@
       "matched_query": "\"data center\" construction"
     },
     {
+      "title": "Nscale Pauses Construction of a Major Data Center for Anthropic - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQkJmcE1HZmY1SGE4bnZaalFQZHRSeFV4MnFiZTBnYTM3VmRCX1R4eGxyWktzS0daZ2FyWHM0aGRIYnNqZkR3SEhPUVhaRkI4UTdvOFpuc0ZxTnh3X0VvaVlBaEpuaWI5SDFqbUQwbmFsMlJpMkNmcWRwQ1cxazNvM245SWROTF8wVFphdi1FUEpXdWRjUFBTYjdPZzc3RkJac2dF?oc=5",
+      "source": "Yahoo Finance",
+      "published_at": "2026-12-10T12:39:14+00:00",
+      "category": "Data Centers",
+      "score": 76,
+      "sales_angle": "Investigate cooling-system OEMs, mechanical contractors and operators for hose, fittings, couplings, seals and other fluid-handling requirements.",
+      "matched_query": "\"data center\" construction"
+    },
+    {
       "title": "Energy prices are cooling, but the data center boom is keeping inflation hot - Marketplace.org",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOHR0Sm5FODRGUklLOGVtWVdZR3ZFUnRSVXVXUmZNTUgzbEVUWVQxNC1QYlBmTTZDd2VUVmZlVTF4dndmUktScnk2VmFkeUhRM0psdXV6WW1ibTRpTkhtVW1wNnQzRTRSVE9XNjl5QnFCSW1nTzhHUmVTNnIwS0ZocU9NLVJyd0laYWs1WEpyZGFPYnd6cnBhZTdn?oc=5",
       "source": "Marketplace.org",
@@ -176,10 +196,10 @@
       "matched_query": "\"data center\" cooling"
     },
     {
-      "title": "JCDC study looks at cooling choices for data centers - Centralia Sentinel",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdU45NWo1X05KRW9TRkdWUUxpakkzdzl1djNxd2N5V3U5eXE2STdyd180b25kSEtSVmdIYktMelkzaFRNRm5uWUlwblFQa3RJODQzbzl3S2pKMHBtR0VzcFV6bUhfZjI4amxWaUtDZjhNZjVSRm1NNHZXT1dlVzJhSUttMFZYY3hYeTJmYnpmZXRBUmtSd2N4cVZ1WF9BTDg?oc=5",
-      "source": "Centralia Sentinel",
-      "published_at": "2026-12-15T17:53:15+00:00",
+      "title": "JCDC study looks at cooling choices for data centers - www.morningsentinel.com",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZzlSb1dhUDVkOUdqdmxNTmZwdTBxRXlxaks3eXhIcnZFcVcweUVzaTVna0dGZ0JGZFRWQk9jazZpSFdrNTJmTVhTaVhOcWVqQS1BUW9XZHlGUjV0Z1FERkxSVEdwcXBOaWNZRWZVZ0x5SDFfbUdmUDlFdVhCXzNNRXlOX2poTnh6ZVRpeVRoUy1TNXdEcVdnRzVZSmlPWEla?oc=5",
+      "source": "www.morningsentinel.com",
+      "published_at": "2026-12-15T17:14:39+00:00",
       "category": "Data Centers",
       "score": 75,
       "sales_angle": "Investigate cooling-system OEMs, mechanical contractors and operators for hose, fittings, couplings, seals and other fluid-handling requirements.",
@@ -196,19 +216,9 @@
       "matched_query": "\"hyperscale\" data center"
     },
     {
-      "title": "Data center cooling startup Karman Industries closes $320M round backed by Google, Microsoft - SiliconANGLE",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNOGQyTkZaMlhHVkw3cHlvdXpZNWptSzUtb0dMVE9PZGp2VTA0REt6MUZybjBZQ2xzMGg0c2pBX3dJa0hGTVAxejhyWWFoQXVXUWF6b25jakVvUzFSeDV0czZTa2I4UVhUdGtTazlEa3ZFX0xUTHdCeEVIdThINUdxeXpfbjBQTDh6V29hSFpWR0w1bmRyeTljQkxLajFydnhXbDhMVGI0NUdxY0dtLVNoUGRkN0NiU0UxVU9QQkNpY2Jzdko2NlE?oc=5",
-      "source": "SiliconANGLE",
-      "published_at": "2026-12-11T21:13:00+00:00",
-      "category": "Data Centers",
-      "score": 75,
-      "sales_angle": "Investigate cooling-system OEMs, mechanical contractors and operators for hose, fittings, couplings, seals and other fluid-handling requirements.",
-      "matched_query": "\"data center\" cooling"
-    },
-    {
-      "title": "Jane Street Backs Data Center Cooling Firm Karman Industries in New Round - Bloomberg",
+      "title": "Jane Street Backs Data Center Cooling Firm Karman Industries in New Round - Bloomberg.com",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONEQ5d0QwOTVDZnJ1NGhqSzVuamhtYnZqMEljUEZTRlBHMVNMWGVWV0Q3NnRXZ2x6VUJmeTVUQy00WkhhQ0JsOUphVzN5MTdlRnlLakliUmU2cGY0SzF1U1RTVko4c182TXZ5blJjNEJ0T19OanV5aVRva3lyMjhBWnhuOXRILUp5bnhjNGoyLWtSdVlzekVzV1VoLTdLczNLaFhYZjV1N1VTcVB6ay10ZjlreDF6cWxBeEM5VXJlWldkQQ?oc=5",
-      "source": "Bloomberg",
+      "source": "Bloomberg.com",
       "published_at": "2026-12-11T12:00:00+00:00",
       "category": "Data Centers",
       "score": 75,
@@ -226,6 +236,16 @@
       "matched_query": "\"data center\" cooling"
     },
     {
+      "title": "Samsung lays out for $14.5B for data center cooling specialists Modexus - Network World",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMVRNSG9STjV2NkdfNmVCNnZsY0ZwbFlrdnVlYmZUcWI2cEhuZGM3d2V2eGdUVXNlbzcyek91azdLSzFvTDVWdkxGTmhHTks4b0dOOUcyTGR0amhWNndZLVVBNGF0Q2xXX0dhSUhlUVlpdUdvSW82ODhialZQNFJBWGxiMVJOZmNFbFV3WmxBSHFVZE0yVXh0dTdydXItbkI5M25tVXIzQlMwVVRUS09yalpDZVpKZk15R2ppSQ?oc=5",
+      "source": "Network World",
+      "published_at": "2026-12-10T21:38:28+00:00",
+      "category": "Data Centers",
+      "score": 75,
+      "sales_angle": "Investigate cooling-system OEMs, mechanical contractors and operators for hose, fittings, couplings, seals and other fluid-handling requirements.",
+      "matched_query": "\"data center\" cooling"
+    },
+    {
       "title": "Samsung Buys Modexus to Secure Data Centre Cooling Supply - Supply Chain Digital",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPWFE3cWZDempzMjhidGJZUUdnVVF1eEl2NGJkSXR0WDRaNlBCY2VzeTlza1lGdGM0TkNUWkVtemhmQkVCdS1kU3prTGdyUGhUSEYySFlDdWdPNDZJYldwWmVqSENfbDJIMFFCZXQyVnFGekhLVlpyQnZVYUVxTFRNMHZnQklkMTFudlpRcEg4TkVfNGNJb195cVFvSlFZbnpKSkFLdVpUZmZXX1Jlbjc4VE5ZMEptTTBnVFE?oc=5",
       "source": "Supply Chain Digital",
@@ -236,50 +256,10 @@
       "matched_query": "\"liquid cooling\" data center"
     },
     {
-      "title": "M&A: Samsung’s US$14.5bn Bet on AI Data Center Cooling - Sixteen:Nine",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdHJKeGJGaUZaODRkVEJsVjZnMUl3QjhnLUxLYk1tcGJZMHpJa2RVUW1UREZaQU1HNnEwTFFrVEo0eW9WUXp5ekJ5bkRmRTEycENZS0pNN1dDUWtFX1hCamVGTDZOWFo4aDU2SjdVdV9fX2oyMFlHZGRQREdUS0gyR2VfQWtneFdfTUoxMlBIWQ?oc=5",
-      "source": "Sixteen:Nine",
-      "published_at": "2026-12-10T04:53:47+00:00",
-      "category": "Data Centers",
-      "score": 75,
-      "sales_angle": "Investigate cooling-system OEMs, mechanical contractors and operators for hose, fittings, couplings, seals and other fluid-handling requirements.",
-      "matched_query": "\"data center\" cooling"
-    },
-    {
-      "title": "AI Data Center Cooling: Nortek's C-Force Approach - Bisnow",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOR2Vud2RhTmljVW10VWVfZkFSQkRTOUE5VU51cWFVQ3h0SS0xNEtaNmV4aWFRNU5xaFlBZFpqMV82Tm5jTXZ1WDZkWTA5ejYyaXdSNVVkc1lPenpLR3BYX2UzNjZzRzlNOUQteng2RWUyMGh6Z3Z3MWluZVVPcmNOaFpWZDFwSEE2N05hWG9XUWozVl92YkpjTXljNWxHcWN1SXlmLVI0dDFEYUl1cXB6OU0yckE2WFA5NTN3cFZId193Y09VZHNlQV9DT1JaU2dydUNscmVxRQ?oc=5",
-      "source": "Bisnow",
-      "published_at": "2026-12-09T16:00:04+00:00",
-      "category": "Data Centers",
-      "score": 75,
-      "sales_angle": "Investigate cooling-system OEMs, mechanical contractors and operators for hose, fittings, couplings, seals and other fluid-handling requirements.",
-      "matched_query": "\"liquid cooling\" data center"
-    },
-    {
-      "title": "BORA completes construction of new manufacturing facility in Germany - KBBFocus",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbkFFMGdVczFFZWlvSXMzc0dDYkVTMWViS0pmREQ4Z1B4VWhUMVZhR2dYcHBkR1dUUjJ4UFhCTFhLNnZmZmN5WnpXUDBiLTF6YXhYdDZuVmVrenJtOW1MblFvX0xzdFFjandrSlZnRTRLbXF3dkc2Rmc4VjBsSEs0M24tX2FZQzYxaHFmZzdKZWJiSzZDNWx6c3g5RE5pRUhs?oc=5",
-      "source": "KBBFocus",
-      "published_at": "2026-12-09T15:18:43+00:00",
-      "category": "Industrial Expansion",
-      "score": 75,
-      "sales_angle": "Identify the plant owner, EPC/contractor and maintenance team, then evaluate new OEM, MRO, hose, fitting and fluid-transfer demand.",
-      "matched_query": "\"new manufacturing facility\""
-    },
-    {
-      "title": "Samsung Electronics to acquire data center cooling tech company Modexus for $14.5B - AP News",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWjVhU2JVQ0RFbHpHZTVQQWRTcGZpU2hSY1NIc19qajl0SDFOZ1ZNWnNWendwZG5heXpHWnphaWVHdktlal9ZNzJrcThPRjNXNW5PS05malBJS3ROSjJCYzJUTEd1YWxTdnpFTjQ4bXFtdElkMHVVM19ySHRnZWhGVThsbkpuOHl2VmM3d1lTNUZodW5WSWJSNmNB?oc=5",
-      "source": "AP News",
-      "published_at": "2026-12-09T07:09:00+00:00",
-      "category": "Data Centers",
-      "score": 75,
-      "sales_angle": "Investigate cooling-system OEMs, mechanical contractors and operators for hose, fittings, couplings, seals and other fluid-handling requirements.",
-      "matched_query": "\"data center\" cooling"
-    },
-    {
-      "title": "GE Aerospace plans new giant $350M manufacturing campus in Washington Court House - Dayton Daily News",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQLV9zdFBQMG9qMThtbUxNdzA0eV95MkxsNTVxeHBicEtud0pPWWUyNjQ3czJ5eG5jNUMtMkNpcE9tWG1KTERFT0dNbTYxaVp3VFRSTHkzWG1Td2FyLVd4bHJNb3lMUU01TzJjenZzLTVJZE1JUzFva2Z3bWsxM2RPV094TFd5ZGVtVEhSVkpyaFBJNFIx?oc=5",
-      "source": "Dayton Daily News",
-      "published_at": "2026-12-15T17:00:39+00:00",
+      "title": "GE Aerospace plans new giant $350M manufacturing campus in Washington Court House - Springfield News-Sun",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNX3cyRnY1cEJIeXliMFZfYWpsc0pUNHhtNnFwSjlvR2RuNk5TNUo1QlpQenVmVmppZUlPQ01weXZQd0lBUVhaZ29tNHA2OExEVmlUMGtnMnhoeW1XWFhnaGU2M05zT0twajBMYzBtQXM5M0I5Q3ZtdjFaTVRIelk5R3I1OFozbFc4VnhOMEpuM0lBbUVFX3FKc3laTENBTjJzVmF6cWM2S2VoZGFvcE1rOHBtMFdtaFZUMVNrUkNJbF9zdGVXNkpDVk9uM3N0Q19HM0QxOU1VS3BlV1V3aGZTRGJsVVJRaUlLSkVxZk5mWlAxd1RVdGd0aHdPeVpRd09t?oc=5",
+      "source": "Springfield News-Sun",
+      "published_at": "2026-12-15T17:02:45+00:00",
       "category": "Industrial Expansion",
       "score": 74,
       "sales_angle": "Identify the plant owner, EPC/contractor and maintenance team, then evaluate new OEM, MRO, hose, fitting and fluid-transfer demand.",
@@ -296,9 +276,19 @@
       "matched_query": "\"new manufacturing facility\""
     },
     {
-      "title": "TSMC Picks Site for $22.6 Billion Chipmaking Plant in Texas - Bloomberg",
+      "title": "C.H.I. Overhead Doors Expanding to Utah With 379 New Jobs - Manufacturing.net",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbjlTeE83SDBjRVhPR1NnWmpHREtSLUtWaXhPSzZPNWNpcU55ZXZpNGwtMDdDVGpyWjhsclpDLThDS3lGeXVpdUVseWJtRG1iVkRsMU1nVGJ2RnkteFBfQ0N1NE1Va0pDRm4yWDlyOFFRSVdQNUl2N0t3bUYzMlNkRzVVelo1QzNfdUhjOUZDckl5eW12QUZRTWpQWi03QTBvRFRvd0pHT2JIMHZYRGc?oc=5",
+      "source": "Manufacturing.net",
+      "published_at": "2026-12-11T22:38:10+00:00",
+      "category": "Industrial Expansion",
+      "score": 74,
+      "sales_angle": "Identify the plant owner, EPC/contractor and maintenance team, then evaluate new OEM, MRO, hose, fitting and fluid-transfer demand.",
+      "matched_query": "\"new manufacturing facility\""
+    },
+    {
+      "title": "TSMC Picks Site for $22.6 Billion Chipmaking Plant in Texas - Bloomberg.com",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPd0s4dVh1VXlpbXFKc0ljMmd3aDZXemVYOUFodHVLaVdDVVl3VmVoY21pQ1IzdnFTOTRHN29WbnFwekFia3JaZjd2ZXlac0Mzdk9LMmNnV3lHcWhGLTMyalJJNThCY1dRZlgtNTB3T0tBbWNaN0l1eWg4Zk5sMmE0anYyc3pMdzZWaG56LUxOYVBWYnphMGxIeWx4OUEzdU5NMjBLTEJfQmtKTVNKVlE?oc=5",
-      "source": "Bloomberg",
+      "source": "Bloomberg.com",
       "published_at": "2026-12-16T01:42:00+00:00",
       "category": "Industrial Expansion",
       "score": 73,
@@ -396,24 +386,24 @@
       "matched_query": "\"industrial project\" construction"
     },
     {
-      "title": "Henkel's ATP Opens New Facility in South Carolina - CHEManager",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUU04eU9wVXlhX19vcTFfQ1lWcDhWcmJjU2lvbUlRbDZwa2l2eE0tUFdKQTNxOWpQajlwZ1M0ZWNTRUNDeWJzZ3JpejZCdjhWRTczVVVOSlBTeHFsT3ZMV213Q00zU3pZT0FMOG1Jb01qQ1V3NVZucl9MQUlLb29TV1hCSmlVS1ZmMGIzZEdHTHBBcDgwT1E?oc=5",
-      "source": "CHEManager",
-      "published_at": "2026-12-12T09:39:29+00:00",
+      "title": "Robin Industries to add 120 jobs at new facility in Jackson Township - Canton Repository",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOcXdxUEpoOEcyaWJNWWQyTnBpRG1oQU5HYThVcU1OcnRabU5RbVRabDZDbGwweWRiWm82ck1aWVhaZ3JNa0xWdFJWUWN1T25Balc5eWZTbmxMeXdlQnRmQm94N2ZkMzNPdGJqajYydUZIa0w5T2dCc09QbTZFTDlSTEtGMjFGN0pmZklNRHFpa1FMUDB5YVpwUksxYi1IRjZfTi1USFVIeElleFZPVkhBVDlzQVd0TUFadWtBbHNtUnBlTGhfUWNCUnQyLUV2UQ?oc=5",
+      "source": "Canton Repository",
+      "published_at": "2026-12-16T15:50:00+00:00",
       "category": "Industrial Expansion",
       "score": 69,
       "sales_angle": "Identify the plant owner, EPC/contractor and maintenance team, then evaluate new OEM, MRO, hose, fitting and fluid-transfer demand.",
       "matched_query": "\"new manufacturing facility\""
     },
     {
-      "title": "Petrochemicals Market to Reach USD 903.6 Billion by 2036, Growing at 4.3% CAGR | Transparency Market Research - EIN News",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOckFWVUJaUHpBUGt0UkVEeERFa0YxTTdfQ3l6VXVReDN0cC1XSVlUalk3dzk0SUJwd3YxUkVvdGxtV0xGUnYyRzA4TEdCelJuOTVqN1phbWd3Sll2VEJjVVRUNmZMLWpXR21OdVBhendLbHR5cWhOR3VZLW9sMy14SUhhYzVyT2cxU3JoYTljSnlRSTg2RXUxLUdkbkE4ekphZUp4anNJQkZKQnp3eERqLUtjUk5scHVENWU5eGhKU3kxYjNsNjc0ZUFIS042YzhsbkFEYjhCYWVtWFZyRW56ZQ?oc=5",
-      "source": "EIN News",
-      "published_at": "2026-12-11T10:12:00+00:00",
-      "category": "Energy & Process",
+      "title": "Malaysian Builders Poised To Gain From US$63 Billion Global Wafer Fabrication Plant Spend - BusinessToday Malaysia",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOYWg0RXZ6TjV6Umd6YUJ2UXB1WWRiSldObnNLY0Q2VlFyOURKdVhwWHpDNTducmFBOUIyRkVGMkI3d2ZBeFRvOHYyMTJOUUpCQU1nR1FoMU9uUDdjMWRQQkZPV0M3N1E5Q1dQYWJ2bG90UE1FcHkzTnp6RXcyV0VrSkxMNEJvVHloOGJ6b05GMmsxZ25HY0pScFp4NnZsWHRwX1JjMldRc1dVZDh2SndWbWdKaDhWM2w3dDdUNUZnbXdkNWtKSEphdUEwVl83Zw?oc=5",
+      "source": "BusinessToday Malaysia",
+      "published_at": "2026-12-12T04:45:50+00:00",
+      "category": "Industrial Expansion",
       "score": 69,
-      "sales_angle": "Review process-fluid, transfer, stainless fitting, sealing and maintenance requirements tied to the project or facility expansion.",
-      "matched_query": "\"petrochemical\" expansion"
+      "sales_angle": "Identify the plant owner, EPC/contractor and maintenance team, then evaluate new OEM, MRO, hose, fitting and fluid-transfer demand.",
+      "matched_query": "\"plant expansion\" manufacturing"
     },
     {
       "title": "Africa's richest man unveils $68 billion expansion plan - Africanews",
@@ -424,6 +414,46 @@
       "score": 69,
       "sales_angle": "Review process-fluid, transfer, stainless fitting, sealing and maintenance requirements tied to the project or facility expansion.",
       "matched_query": "\"chemical plant\" expansion"
+    },
+    {
+      "title": "Mandan voters reject hyperscale data centers - Prairie Public News",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOYjB3VXNseFRDV3pnRmM2c1kzV2hYR2ZOenJCS3V6ZlRxSUZaLVc1ZFFydzEtUzFlSVNUVDVsQUxNMUxqVVVwcTBoZ0w1aWJzbHRSaFFrVVFRMFZaaVFZQXExd041VlJBZWEwZ2ZUQVRfTUZHRF93NnFaRS1vSU10Q2NZV19vTTRfRHNrMlVZbThRVkQ4dHNIZERSdjUtQQ?oc=5",
+      "source": "Prairie Public News",
+      "published_at": "2026-12-16T17:57:24+00:00",
+      "category": "Data Centers",
+      "score": 68,
+      "sales_angle": "Investigate cooling-system OEMs, mechanical contractors and operators for hose, fittings, couplings, seals and other fluid-handling requirements.",
+      "matched_query": "\"hyperscale\" data center"
+    },
+    {
+      "title": "Telehouse Canada wins DCD award for liquid-cooled Toronto data centre retrofit - Data Centre Solutions",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQaUd6aTh0ZmZBUjFzempIbFpWcWJ0NHpyMEd2OUhTYXlBZFlrWmpDUkpRRnVHNW9oYlVwYWhSQkJ4dGVaUnpCRTZaS0Q2Vk9MRGRuQmdnYWFoU3BsVWhnSDJhTmVIcEFTZVM1ZXV1MTZDN3dzeFBmTWZjalczZ2NPUTdGckxkY1ExVUN5TUFYbEs5Nmp0Nk93c1NfX1lLVE53S2t2d1dvcTFPSmN3bGdiODNkX2RwWnRkUGc?oc=5",
+      "source": "Data Centre Solutions",
+      "published_at": "2026-12-16T08:29:49+00:00",
+      "category": "Data Centers",
+      "score": 68,
+      "sales_angle": "Investigate cooling-system OEMs, mechanical contractors and operators for hose, fittings, couplings, seals and other fluid-handling requirements.",
+      "matched_query": "\"liquid cooling\" data center"
+    },
+    {
+      "title": "The next phase is two-phase - Data Center Dynamics",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWTZCUXBaelEzc2dhVzlEZFlPX2NOanhwcEZZbVh6RDkzelhWTl9ZR2Vfc3VkUURmLUxwSDdYMlB4RlNrUE11T0pacGJsUzVOUHlsU1NWQ2t1d3lDSGpleE53T0l4b25NVWZwTkxFZHhvZmZsWHh2LUMyNFc5dXlPZzE0eXQ?oc=5",
+      "source": "Data Center Dynamics",
+      "published_at": "2026-12-16T08:07:45+00:00",
+      "category": "Data Centers",
+      "score": 68,
+      "sales_angle": "Investigate cooling-system OEMs, mechanical contractors and operators for hose, fittings, couplings, seals and other fluid-handling requirements.",
+      "matched_query": "\"liquid cooling\" data center"
+    },
+    {
+      "title": "Manitowoc County residents petition for ban on hyperscale data centers - WBAY",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSjd1SHRPWXVGN1JtYWFwemh0Nl9GMGRiTmlQSloyVHBPRTEzRmhHS2RwWVZMUl9pT0k5V1VIX2oxT1N4OUdaRU8wSXlnbmJFUS1kZi1mVnR2d0RJb3JkSldSdTdrNUFMN1NEZWotbmZ0UWZWTmRyUVZnLUV2ZGMtbUhyU01mWTdKQmdlU052ODFtbzA1ckNsTnAzaXnSAbABQVVfeXFMTTFSSU16UnA4SGt2WUVCMzI2Umpyek8teUVDNkx2MHROeV9vSFFCaEpBekdldnhjbzNrUk5IdXhnbXBrUThLaUtfcnRoMmlGd2N2d2ZSWUYzWlpsNE5tR3hvbGRJeXRMX0dHRGxjaGxpYl91aWZJMTc4MHZpdmhqRTBPNG4wazU2ZHVYV2p2ODdtVVI5S01XV29Qc1VJUTBLczJtTW9ZVHFWMEZ6VVlyYWs?oc=5",
+      "source": "WBAY",
+      "published_at": "2026-12-16T04:23:00+00:00",
+      "category": "Data Centers",
+      "score": 68,
+      "sales_angle": "Investigate cooling-system OEMs, mechanical contractors and operators for hose, fittings, couplings, seals and other fluid-handling requirements.",
+      "matched_query": "\"hyperscale\" data center"
     },
     {
       "title": "Spray Tower Units Market Growth Through 2035 Supported by Semiconductor Fab and Chemical Plant Expansion - IndexBox",
@@ -466,6 +496,16 @@
       "matched_query": "\"refinery expansion\""
     },
     {
+      "title": "Data center planned at Albuquerque development, federal filings say - Searchlight New Mexico",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbU0tUkVCWk1xdUh3TGRhbXNETFpRaEw0U2w2SWVna0hlZ0lPcTJLWjhqTmk2ekUtaW1FQXBIdXJRcEFVRlNmSVBiVU5RR2IydUNSSVdBbHpEb21LMmZ5RDVPRTlVSWxYNlhuZ0dNc2Z2V2RPY25Qb2phay1yaXItRm5GOVdvcnp1Nkk2SE8zLVExM3BMQ00zTQ?oc=5",
+      "source": "Searchlight New Mexico",
+      "published_at": "2026-12-15T16:20:31+00:00",
+      "category": "Data Centers",
+      "score": 68,
+      "sales_angle": "Investigate cooling-system OEMs, mechanical contractors and operators for hose, fittings, couplings, seals and other fluid-handling requirements.",
+      "matched_query": "\"hyperscale\" data center"
+    },
+    {
       "title": "Rise of hyperscale data centres: Evolving property risk perspectives - Swiss Re",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVHFpSlZ2aW9Bb2E1WVJxWHJoV3F4SjRVNVE4ZlkxUGtzMDQxb2hVbWpJdmNpWmwtRnFjeXRwQ3d6dkdSZFBteVNPWTI2ZjdTbHk1c3pmZmZwSlo1a0lxalR3ZUVmdHhwV255b3VlNjFRc2xLZFZWNGNldGF3X3lPSnpfUEgzV0Jj?oc=5",
       "source": "Swiss Re",
@@ -496,14 +536,14 @@
       "matched_query": "\"hyperscale\" data center"
     },
     {
-      "title": "Thermal boundaries in AI infrastructure - Data Center Dynamics",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMWszRXIzRFpxSkRiZHVrWURtN0V3RmRSdVNaUXNRMVljYjdhdE5saU1iN2tRNmF0dFRydmd1YkV0RGhiRXNnT2JEekwzWGw0TFFSY1BVYjNMdWdzR0xaNWV5WmVzTDNZQ2FXNWRTc3BrdUM1TkFhQnVLT0xMSkN6cGQtWHJEZm4teGRtbjAzTXg?oc=5",
-      "source": "Data Center Dynamics",
-      "published_at": "2026-12-14T17:28:15+00:00",
+      "title": "Leaders take data center questions on the road - Tri-Cities Area Journal of Business",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMndGSVh3RWhhbzVkeWEyWUpZTXJKS2pSeGVzM1c5cWRRQzJqVHVOSDZTa0F6M1RfUTNUSFFEYUZxVXZvN0VwczlPS2l0V0d0U0pBeEN6Yy1BR0VqV2NpYWsxMHFtb3VfQjVVVGV3Umhpa21UVEV1WTgzOWFmYTNlNUxkeGlaUQ?oc=5",
+      "source": "Tri-Cities Area Journal of Business",
+      "published_at": "2026-12-14T16:30:00+00:00",
       "category": "Data Centers",
       "score": 68,
       "sales_angle": "Investigate cooling-system OEMs, mechanical contractors and operators for hose, fittings, couplings, seals and other fluid-handling requirements.",
-      "matched_query": "\"liquid cooling\" data center"
+      "matched_query": "\"data center\" cooling"
     },
     {
       "title": "APG Anchors Digital Realty’s Stabilized Hyperscale Data Center Strategy - Yahoo Finance",
@@ -546,16 +586,6 @@
       "matched_query": "\"data center\" construction"
     },
     {
-      "title": "Ciarán Reilly outlines contamination risks in liquid-cooled data centers - ET Datacenters",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNZFF6Ynl3N2hSblAtRVZDZlNnYThFSjJlcHB2eTZ4X1JDQUxfeVItUGNyQ3R3cFBWVmtsTUpzZi0ta0VJZUpJeHFTMFR1cEhTOEJEZDN5ODd5dGpfel84TklNRjNLLUpPbUdyRjJFUzBkR1ZLdTlfaVJLQ0ZxTHdnYzBWc0otQmpsaVFmVl9UT2FhWFlvcW04eDhGazhQNlBxdmpra0tZNUc4Y1RkWDlFUVN0d01QX0p0ZFp6bW5rMlFpTGJaMUNkcEo5N2h3bDB5RWxrVDhURmNpWDBDOGRhX3JHOXZEdHlGSlEtZEVLTk5xZm03dFJRbdIB_gFBVV95cUxPT29sUmtzZDR0QkpFWWpBLTdwNVhQb3Y4MFA5enN4aVJsUzV6aFdIdU8zWldaQkhmR1gwdEVOb0VQWGVGVWNMMWdiMHR1ekdrR05hb3ZEckNYcml5elhDdTcwMEVtZjZiY21WTWo1ZGtHSTFwWHZtRTlzN21SOElFWUdXLVBxZkpLZ3ZlX0FOTW5qWU5taS1qczM4TkluRFhTZWdRY0lYNUV1dTN1QndmQmtCZGFIRXdJdjRMNl9HRko0OEVXd0NQUEdjY1M2V1pJMm5QQVNSeWYyMVRpeXJxSWw0cTNxT0pwLVN6WUJfaUZacUJfeE0tTThCcFRGdw?oc=5",
-      "source": "ET Datacenters",
-      "published_at": "2026-12-12T23:17:34+00:00",
-      "category": "Data Centers",
-      "score": 68,
-      "sales_angle": "Investigate cooling-system OEMs, mechanical contractors and operators for hose, fittings, couplings, seals and other fluid-handling requirements.",
-      "matched_query": "\"liquid cooling\" data center"
-    },
-    {
       "title": "Data centers are eyesores. Better design could help more than just their looks - NPR",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVTU3aC12Ri1YN2tsQWpkcXVVTXAxYmtCT3NiLVBtam1DM0xPZXVwNXN3bEhvbEF1bjV3LXNEV21IUDBIQS16UEEzM3podloxS0hNUkxMUmphQy1RdExUWG5PYzZFTXZRSFc1eGFWS3I0Rk1ITXJYb3lEc1JscE5iQUJuSTZDZw?oc=5",
       "source": "NPR",
@@ -586,16 +616,6 @@
       "matched_query": "\"refinery expansion\""
     },
     {
-      "title": "Nehring: Why I am proposing a ban on hyperscale data centers - HeraldNet.com",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVk4zOHIxam5rTHRqX3RsTDFGOEp5MUlleTd4MU5xVE9mNXpQdENPajVWYVFJV1FhQ1pIYS05SURWa2V5T2toYzBPdUlYSVMxWnBkc2tfbUxWX1RjaUs1NXZMUURGTUhNQ2RFeXVpbUtqN21hN3E4WHpDS1NEZWh3YkctOHoyMXRtaUdDLTBwS0EtdHZVRnFuMFl5TTk5Zw?oc=5",
-      "source": "HeraldNet.com",
-      "published_at": "2026-12-11T20:26:29+00:00",
-      "category": "Data Centers",
-      "score": 68,
-      "sales_angle": "Investigate cooling-system OEMs, mechanical contractors and operators for hose, fittings, couplings, seals and other fluid-handling requirements.",
-      "matched_query": "\"hyperscale\" data center"
-    },
-    {
       "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers - TechCrunch",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTHh5VW1KUXMwLUNCcG11ckdVLVYtVVFSMl8tYVJoVF90QU80X0lmT1N3RWF5OFRsRVE5c1ZuU0s1eUxMR19udFNkTDBJUERjTTlCU1Q0d19qb1plVm53aU9kakJSWUREMUV4cExfZFR0QmlGaXdtV1M3SU5wUjFxRmQzcVlNYklfRURDd21YYi1jMjcwZXpQeEJXVG1VdkdwQkdn?oc=5",
       "source": "TechCrunch",
@@ -616,24 +636,14 @@
       "matched_query": "\"data center\" cooling"
     },
     {
-      "title": "Nscale Pauses Work on Anthropic Data Center After Cash Crunch - Bloomberg",
+      "title": "Nscale Pauses Work on Anthropic Data Center After Cash Crunch - Bloomberg.com",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOXo4WGZTcUltZWlqWmhxTXQ1c2wydWcxZjJSWTRLNGhQVDBLLXYyNVllazJya0ljTmtlcm04ZGVBQkhEdGNEb1pLYmZSWHlnVHk0bThrNkxfZmdvei03VVBPYmY2N01PZENGWlRqd0FHcGc3dEdmT3BYR2xkLTZEa0lHNTMwMVJIaXV0NTFyUklGOUlMenZCb2hEdnk2SFlHVWEwRmFKTDRBaDJhX2hOUndSZEU?oc=5",
-      "source": "Bloomberg",
+      "source": "Bloomberg.com",
       "published_at": "2026-12-10T19:57:45+00:00",
       "category": "Data Centers",
       "score": 68,
       "sales_angle": "Investigate cooling-system OEMs, mechanical contractors and operators for hose, fittings, couplings, seals and other fluid-handling requirements.",
       "matched_query": "\"data center\" construction"
-    },
-    {
-      "title": "Columbus data center trial pushed to March 2027 after city asked to dismiss the case - Columbus Ledger-Enquirer",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUGM3cEp4T3FnUXRPMmZacFhZejMyb0FPZ0NlVzhGSndScmVWS1liQXhqRXBrODRGZXZvNlNmUFdRT0Nka1VaZC1HdlFFRWtvT0p1S1hGZ1lySG5tczF1blVNOG9uOWJONkNnZXpCdFpQaURpaWRrVG0zY3pkNHFlTUJwMUPSAYQBQVVfeXFMUHlFNjZUY01jbTdBckl0VFhoSndlckVCMkZ2NFRnaElNR2ExYkszZVM5c2VoeUZQSnBQRTcwZlBsNDgzcHNYSG1uTEVkZHhlUVFkMUxUeGVwTWI5dWxxUXRoZDFPcThwNFp3cFhYWkNWWVhMa09vOW81QS1Xb2tTc0Y2MUlz?oc=5",
-      "source": "Columbus Ledger-Enquirer",
-      "published_at": "2026-12-10T19:47:20+00:00",
-      "category": "Data Centers",
-      "score": 68,
-      "sales_angle": "Investigate cooling-system OEMs, mechanical contractors and operators for hose, fittings, couplings, seals and other fluid-handling requirements.",
-      "matched_query": "\"hyperscale\" data center"
     },
     {
       "title": "How Much Water A Data Center Uses In A Day - WorldAtlas",
@@ -666,54 +676,14 @@
       "matched_query": "\"data center\" construction"
     },
     {
-      "title": "Data centers can produce pollution that is detectable from space, MIT study finds - MIT News",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcUk5ZzUtWElMZVZKbnZVX0ZzWDEwaW5kUHc4MkRYeGkxTVRqRlQwNGJPNzkyQTVGcWFfNF91ajBrZGxQQnBkVm5iZVdSem83TzM2NWNPcUJVTzlfSUMta1A4R2NOVVhzTmZUQnZVVV9wbE5pTExwVnQzSjdSR05zcFlxQVVQbVFycWhoZGxnOFo?oc=5",
-      "source": "MIT News",
-      "published_at": "2026-12-09T19:20:00+00:00",
-      "category": "Data Centers",
-      "score": 68,
-      "sales_angle": "Investigate cooling-system OEMs, mechanical contractors and operators for hose, fittings, couplings, seals and other fluid-handling requirements.",
-      "matched_query": "\"hyperscale\" data center"
-    },
-    {
-      "title": "The AI data center boom is making it harder to build anything else - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdFhTLW14bjVfUkd2MkVfclVDX1BMV1ZjNml4cUVYdUtjNm93WWxPZHpLNllyZlpYYmNqQVFaUWpJenpMdGhmWGJSYThuLWZtdjk0alZXb0pLdGtGVHAzU1p6SXpYclJqVkJHN2E2c1pRWHhIdjRNdWtxTVViMWo0VEtPSXZvZE1sY0RiVEVUNGxBTHVXbWRNUDFqX2Vtc1BPbUlrdmFRcUZ6RnJuMDhycFZlOVEwZjdDTzAySGZJUVFZcGdP?oc=5",
-      "source": "Yahoo Finance",
-      "published_at": "2026-12-09T15:00:14+00:00",
-      "category": "Data Centers",
-      "score": 68,
-      "sales_angle": "Investigate cooling-system OEMs, mechanical contractors and operators for hose, fittings, couplings, seals and other fluid-handling requirements.",
-      "matched_query": "\"data center\" construction"
-    },
-    {
-      "title": "Dangote Group earmarks $68bn for 700,000 bpd refinery expansion across Africa - Businessday NG",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQYW1KaW8yUnotTDkzYUtPX1VyZ0VKSEExTEhJX21GR0hCeE9ueHJra3ZCaHFWUFR6cjF4SUNiaUFNMkhoM3BxOTc0eDBDV2pHTS1kQWxVQWsxc0hneTRaTXJ1bmdrdnJLRG9vaGwtMF95X29rYllXRDVZQnVKOFB3c3pJR0gzVWVBNDJaXy1jRlBLZW1jOEdTa1ktWk1Pem1GOTRnRWRKTk9KdXQ1NmlTaVk2c2pIRzN4OXBmOVl0ZWMwUdIBxwFBVV95cUxNc3NXV1NpcG84TlFxbkJvYWFSa1dMdHViMVlFZTI3c2VqQUFPOTBweGNUVF9wX2xrVk05eG4tZVQ5ZkVMa1dFd0hpbExQN2pROFZxM05vR2JDSUVoSkFqdzJjVDA1UkdwUHU0ejdIVnhoSVVYQlp0NW8xa2hfcExTQUVFaDJIQ210cW1QejgyNW5FSndDT1psZWxMWkhwVC13RExmNEt3ZkJiUXJpdE5CRmVHWXRyWDI2aXpuU1VvVXVFODRLMklr?oc=5",
-      "source": "Businessday NG",
-      "published_at": "2026-12-09T13:48:41+00:00",
-      "category": "Energy & Process",
-      "score": 68,
-      "sales_angle": "Review process-fluid, transfer, stainless fitting, sealing and maintenance requirements tied to the project or facility expansion.",
-      "matched_query": "\"refinery expansion\""
-    },
-    {
-      "title": "Dangote Group plans $68 billion investment across Africa by 2030 - Nairametrics",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcE54YTZRSmN1cWR0UUxuRWs5aGZYcFh5UTBuekhTWmxlZEo3SnVkUHpTYXRyN0pnSUlvS2llMHlvUnRRQjk5Wm5sa3R6bGZ4bW94ZXZmcXJSYkVmRlNYbFNkY2RiTG8yN1ExWFplNlhHQWN1b2VTNEVGckFjdzlMYTVQOWZ5c2ZaWlpDcUtwdzhSRXB2SWc2aU9nM2MzbmVNY0E?oc=5",
-      "source": "Nairametrics",
-      "published_at": "2026-12-09T10:12:55+00:00",
-      "category": "Energy & Process",
-      "score": 68,
-      "sales_angle": "Review process-fluid, transfer, stainless fitting, sealing and maintenance requirements tied to the project or facility expansion.",
-      "matched_query": "\"refinery expansion\""
-    },
-    {
-      "title": "Nigeria’s Dangote Group plans $68bn African expansion by 2030, including new Egyptian refinery - IntelliNews",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPV205UjE0Y3JkUEJMYnNSSjNRU0t1WXBrQkctaUgyaGxjQTZZTHVTM0hsQlN3bTJiQk54dkJWNFBGNUF6d0NuMU9NR0g1bUZ1MDJIaVN1ZlI4Wl8xRjBTZEhUUi1GR19Zc1FQeks2MEhkYzVPdzNFUUxZZ18xbUwtNTl3b3BfOUZQX3pKS1dmQkJ1bldPdkpsaV9nRWJVam5MSGdXLTR5NHp6Z1QxaVJOWFZkSDNjQU54UHNXaA?oc=5",
-      "source": "IntelliNews",
-      "published_at": "2026-12-09T09:44:46+00:00",
-      "category": "Energy & Process",
-      "score": 68,
-      "sales_angle": "Review process-fluid, transfer, stainless fitting, sealing and maintenance requirements tied to the project or facility expansion.",
-      "matched_query": "\"refinery expansion\""
+      "title": "Volkswagen approves Audi’s $4bn US manufacturing plant - Automotive Manufacturing Solutions",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNN005N1hVblpNTkVHWGo2Wl96akpxNXl3WVRERzFpTlVrV2hDTEpubHBBdGliZHV3S2ktdFJHWUl5UEd4YXZuZGVtUnBGYUpUMkhJeFJMYXJNLUZtZWU0d09YSGRJRktiWkNXa0NwQzB4azBYTFk0OVVHbXk2VzlPWWtTdFBJbGJYUTdpbmRsWDhQdDJaY3g3X1U3Y2pmNEpXREhIQ2ltdURfR29sYlh1eDRuSmg?oc=5",
+      "source": "Automotive Manufacturing Solutions",
+      "published_at": "2026-12-16T11:25:24+00:00",
+      "category": "Industrial Expansion",
+      "score": 67,
+      "sales_angle": "Identify the plant owner, EPC/contractor and maintenance team, then evaluate new OEM, MRO, hose, fitting and fluid-transfer demand.",
+      "matched_query": "\"manufacturing plant\" expansion"
     },
     {
       "title": "News | Goldman Sachs buys solar panel manufacturing plant in South Carolina - CoStar",
@@ -806,6 +776,16 @@
       "matched_query": "\"plant expansion\" manufacturing"
     },
     {
+      "title": "Airbus to expand North Carolina composites plant and add 300 jobs - Goa Chronicle",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZUtrMy1BN1pfUExMNUc1XzUzdC1NVWUzWVN0clF3NzB4Z0ZCckR1UWNWaDNhTUgycWJYd1hNSF9KWVdYZ0pLV0pmMTBDb25vSDFfZHNJU0thZnpKN1FZVGpBMnE1eS01RjhFUjlhMWNFdnpnM3JaSHZLM2RwS3ZPNnh6MlVsdUJycVpyeUhaZktQQ3dmRHc?oc=5",
+      "source": "Goa Chronicle",
+      "published_at": "2026-12-16T04:11:46+00:00",
+      "category": "Industrial Expansion",
+      "score": 66,
+      "sales_angle": "Identify the plant owner, EPC/contractor and maintenance team, then evaluate new OEM, MRO, hose, fitting and fluid-transfer demand.",
+      "matched_query": "\"plant expansion\" manufacturing"
+    },
+    {
       "title": "Nissan investing $651 million in Canton assembly plant expansion - Plant Services",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMmFEQVk5QVR4VEZkSHBYWDN3UWN4ZVVNa0UybWxhenBsYUdvUHNfRy1NNkZ0aEt1YnR1UUFHMFEydDNfYjVZUm1fenhxWmVEMkNDUjlNYnktbEhCTHBuWWJDSnRKNGJzVlNVRWF6Y19FbG9rV1duTDY4eHRBZDFoR0oyOURKYm1xYlFpWGxNd25UTGJMdldIYnplUjBZQzl3cmMxS0lWY2ttZDN5LTBvS2RsTVFmdGIwWm5hTFpn?oc=5",
       "source": "Plant Services",
@@ -813,7 +793,7 @@
       "category": "Industrial Expansion",
       "score": 64,
       "sales_angle": "Identify the plant owner, EPC/contractor and maintenance team, then evaluate new OEM, MRO, hose, fitting and fluid-transfer demand.",
-      "matched_query": "\"manufacturing plant\" expansion"
+      "matched_query": "\"plant expansion\" manufacturing"
     },
     {
       "title": "Airbus invests $200 million in US plant to support A350 production ramp-up - Air Data News",
@@ -866,6 +846,16 @@
       "matched_query": "\"plant expansion\" manufacturing"
     },
     {
+      "title": "Zero Vacancy Prompts Building Boom at 15,000-Acre Project - Realty News Report",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQzFNaHNLdXBBYUkzOW1jNnVNeVhpck1ua1lpT3pvLVNZTEN3QkZFWUhIaGtvN2U5RUVKV3RISUdqa1ZDY2VsY2RpV2xQUVdVb0lYQkw4ZG1ZRDhCeTJyY2ZzM05McmlzV0x1akRRM3ZJUDE3UHdNeHBrbS1tT2VJUGRzd3ZTLXh2dmhKQmNVOA?oc=5",
+      "source": "Realty News Report",
+      "published_at": "2026-12-16T14:02:38+00:00",
+      "category": "Industrial Expansion",
+      "score": 63,
+      "sales_angle": "Identify the plant owner, EPC/contractor and maintenance team, then evaluate new OEM, MRO, hose, fitting and fluid-transfer demand.",
+      "matched_query": "\"industrial project\" construction"
+    },
+    {
       "title": "Developer breaks ground on $36M project at former flea market site - The Business Journals",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZ2lDVVZpb0dTY1hVSTBpT3RkUDZhWWtqNGFya1dIMVg0RnEwQ1FtU0NaQTNZaVBGX0QyQm1kcWI3bkFZd1puN3VoQklrS0FvNk5hUUhXUlVPektPdE8zU0JkOXNrdXk2R1BSZHFoX1RxNGNVUEVhWnBmRi1uMnRwcFYwZnhVNmpkUklfcU5ocnc3NWQ5SVYwRWQ1cVVoNTFDVTU2ajFCdXJNSkQyYWEydQ?oc=5",
       "source": "The Business Journals",
@@ -896,6 +886,16 @@
       "matched_query": "\"industrial project\" construction"
     },
     {
+      "title": "Mchuchuma-Liganga project’s commercial output set for 2030 - The Citizen",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPX0ZiLXFRaUx3OEFESjNhd1NEUTFSRnNPS2pjZms1TlFPWE1TUjcyVjR3QV9lNlNXeWxjVkowUDhOV3FBWjRWNDlXckxOUEpqRVJ1b1VhbUJ4dTd4dUF5QmRoN2ZQcjRqd05UWUtzZFROdHZsWU9pWTN1TlpxR1dRQzdWMEtlLVp2Q01haDAxNV9xc1Y1Wnl2dl93a3dzMWl5VHBBaGE1WS1Kdk83MWJUcC1jVGI?oc=5",
+      "source": "The Citizen",
+      "published_at": "2026-12-14T16:27:36+00:00",
+      "category": "Industrial Expansion",
+      "score": 63,
+      "sales_angle": "Identify the plant owner, EPC/contractor and maintenance team, then evaluate new OEM, MRO, hose, fitting and fluid-transfer demand.",
+      "matched_query": "\"industrial project\" construction"
+    },
+    {
       "title": "Kassym-Jomart Tokayev discusses gas processing and petrochemical project in Atyrau with Air Products Vice President - Qazinform",
       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOTjBFOUZ0NjUxSnVLeWZMang0T1VmdmxvdHQ0N3JJV2F6ODBVbnE3aFBRcms1RlFHMXVZYjJPbWJzVS1FU25mLUdWbHljbElfNEtpZkRmSFpxcFNZVm1pQWpHRTNpaDNYVFdfd2VtS2J5YXVfTDdEc0tRUERuSEJneGFHM0xYYWpMTkF0MklFYWRwRWFlRGhGa1pVUTRGNUhaek9BenVIdVJDYklzQzY1TUlWSWplSEZ3aDJVT1REeS1NV3pJOWstd3JyajlGWEg0T1NBSVBJVzJyQmRkRFNacTZBTdIB4wFBVV95cUxPUzE3VWtoeXpkMHlXV3pxWUNNT0FtYTJfeGZwcDMweG5pZzZYN0xrTUtJTHcxQVhlSW5wN213NmNQMEh3NnoyeXFGMHlVOG45Qnp1NnJDaE1TbGlDWTNnSzJaZFIwREhmNUlFYjhKNDNrem9Ya0ZVTlhDOEZUaVNtVHBHM2FSOHNpUU11N2dkRmZuR09hR0sxZW1WVE9hQ2h4bVhsSzdIeDZSTk1ONmdTM19WWU54V2luZDIxZE5NTjh4MVlLYlcxQTV4b0lITkRhbHJ3MTdKX0tIbVVzNy1Oa0pUSQ?oc=5",
       "source": "Qazinform",
@@ -906,20 +906,20 @@
       "matched_query": "\"petrochemical\" expansion"
     },
     {
-      "title": "74 Junction nears completion as first speculative industrial project in Union County - Mecklenburg Times",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRWczdVU0c0JRY3IxUXBvaHBndnBaMVBtVmxrSlVlYU5WVlN4Nl8yRUl6TF9EOElMVkhjbUIyMzZUcy1WM291b29PS0FoZVlFS3BsVkpENXFKX3BaemdaMUFFLURNaUl2MW9JSXVETmRMdGhadGZfT01pT3F6WnJvNWt1Tm5INnRjR29GNkctSTNHbzQyZTNj?oc=5",
-      "source": "Mecklenburg Times",
-      "published_at": "2026-12-10T18:11:30+00:00",
+      "title": "Reolum Selects Electric Hydrogen for 200MW Spanish Project in €185M [About US$201m] Deal - Fuel Cells Works",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPY1FnTVNnMWpnVXl1SXlGN2ctdnlENUdHUnBhOVFIQjdUUU4ta2RBeGhxUVhxSUtDZzV1Wm4wWXFPdkpsUXM1a3BhTnBqWURYMEd6c2VnSFY1ZG5hVTlGc0Q0eUpqMzJscEpCWFFPWk5QS1VKTEdhMVl1bkNnMi01N0NDbFlWSjRHMHllcHRCUkpOY1p2RVE5NVNUMGMyWkxwTGhNTVZfbHJqZG50a1ZjUGFNZ1dnQ0dObGRQQmxZYTJYTjJjb0YxRG5jRzd3YTJtdnc?oc=5",
+      "source": "Fuel Cells Works",
+      "published_at": "2026-12-11T13:04:00+00:00",
       "category": "Industrial Expansion",
       "score": 63,
       "sales_angle": "Identify the plant owner, EPC/contractor and maintenance team, then evaluate new OEM, MRO, hose, fitting and fluid-transfer demand.",
       "matched_query": "\"industrial project\" construction"
     },
     {
-      "title": "Opus plans 111,000-square-foot industrial project in Dayton - Finance & Commerce",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNb3RWTTUyV0k2U09KMlh2b0g4R05HR2MyTGRhZmQ0RG5kOWlhenhSbDQ5Y0JLM0xhcHpMRFV3dVctMWcxZ1NUeUVfS3N6ZnNhNjRkWE5ZLTUxWWJ2Wkk3dnV3Q0xuYzZBMEtIeHZYWXlUaUlaNUxaNkdjS01IN0ZTWnNFTGFGQ1g5MHc?oc=5",
-      "source": "Finance & Commerce",
-      "published_at": "2026-12-09T21:35:21+00:00",
+      "title": "74 Junction nears completion as first speculative industrial project in Union County - Mecklenburg Times",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRWczdVU0c0JRY3IxUXBvaHBndnBaMVBtVmxrSlVlYU5WVlN4Nl8yRUl6TF9EOElMVkhjbUIyMzZUcy1WM291b29PS0FoZVlFS3BsVkpENXFKX3BaemdaMUFFLURNaUl2MW9JSXVETmRMdGhadGZfT01pT3F6WnJvNWt1Tm5INnRjR29GNkctSTNHbzQyZTNj?oc=5",
+      "source": "Mecklenburg Times",
+      "published_at": "2026-12-10T18:11:30+00:00",
       "category": "Industrial Expansion",
       "score": 63,
       "sales_angle": "Identify the plant owner, EPC/contractor and maintenance team, then evaluate new OEM, MRO, hose, fitting and fluid-transfer demand.",
@@ -936,50 +936,30 @@
       "matched_query": "\"petrochemical\" expansion"
     },
     {
-      "title": "Pulp & paper project management orders grew by $2.5M over 12 months, driving Timenow's US expansion - The Detroit News",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOSzhaSGx2Qkg5bjFwYlNtb2U0N2dJenVSdmcyeGNLR0xVUlR6aUhCcV9vUnlyczlpc28tcTlJcUtDN2pvZ1hVbnhEdWRWS1Q5NFRxNUdyREdKS3R6azIxbU5CSWtvWnJyYU81d0dwZmhkT0xtSm5vSWRZTHlYaWZxeFFZVzBOLXVVUTdBWFZUT3A4cEtya0JNNDBoSkUzUGg5OHVPRmlCTHIxMlNCN3Z1TTFqMklNT1N0VnNHR29pWVY5SllHSlVJSVZ4dTRBQndySXJxWkE0OUZWVWplMVFBaWtqdk0?oc=5",
-      "source": "The Detroit News",
-      "published_at": "2026-12-09T15:57:05+00:00",
-      "category": "Industrial Expansion",
-      "score": 63,
-      "sales_angle": "Identify the plant owner, EPC/contractor and maintenance team, then evaluate new OEM, MRO, hose, fitting and fluid-transfer demand.",
-      "matched_query": "\"industrial project\" construction"
-    },
-    {
-      "title": "$60M industrial project near Rickenbacker secures an investor - Columbus Business First - The Business Journals",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTHEwWjEwXzhVMkRaS2Q2WE5Hd0RtNTJmdGd5Q0h1YVE0QWJxLTUtOEMwWVEzM05icS02ZldUMG54R1NxUHNWdTN4cmd0VFdKLWxFYWVURks2TDdTdERtWDlsdjZJRGFiYmdXRXBZRHE1NzlZUE9KOTgxSUFXUEtFZkN5U3Y4N2REcnRaZG9wZkNieHhMc1EzcXJXc1V2czNmeGlsNkFRZmxhUQ?oc=5",
-      "source": "The Business Journals",
-      "published_at": "2026-12-09T15:34:00+00:00",
-      "category": "Industrial Expansion",
-      "score": 63,
-      "sales_angle": "Identify the plant owner, EPC/contractor and maintenance team, then evaluate new OEM, MRO, hose, fitting and fluid-transfer demand.",
-      "matched_query": "\"industrial project\" construction"
+      "title": "McDermott awarded early activities for Argentina LNG project - LNG Industry",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUE9kSEFlbXY0czh5dmZLejgzUU5XRDNHY0hxTmRka1l2VUh4QV93Q25HTGFZSjVlOHBhV1V6Q3NCZHQtZFNRTWdpWkY3UnMzTmxYTHd0S0tIN0tPa08yOU05VlBKd2FuUzIxTlgwZmRZeEFjYkZ2UGt2WmJZb0xXN0FzbE5PeWtxYjUyNUlZX2h2V2FSVU9iUFl1OFA0T2h3bjNzUVdEQWV4b09vc3ZQb1M5Y3hHbzJW?oc=5",
+      "source": "LNG Industry",
+      "published_at": "2026-12-16T11:39:04+00:00",
+      "category": "Energy & Process",
+      "score": 62,
+      "sales_angle": "Review process-fluid, transfer, stainless fitting, sealing and maintenance requirements tied to the project or facility expansion.",
+      "matched_query": "\"LNG project\""
     },
     {
       "title": "Trump pushes Alaska LNG project, highlights energy ties with Korea - Korea JoongAng Daily",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSWZrU2hpejdNcm0wRkhWTll2MzJHZl9xeXhZMzh6aVNybEpMZkttQW0wdFV1aVRYVlBJSldXVjY4NHBJZVFXWlR3S2xiU2NSMW1BeUdQWnk0eE5FUmlZcHotUVdkSVpKNEl2Tl9KczNpZkRzQzBiT2xmZnR6Q2JERXo4SmNvS2VsdFpUSG9PSEU4VFpZenhnVF8yYlRfb21qQ0xWMzg5TGt3dzgwcW5xRnRoYVBSQQ?oc=5",
       "source": "Korea JoongAng Daily",
-      "published_at": "2026-12-15T23:58:49+00:00",
+      "published_at": "2026-12-16T00:53:15+00:00",
       "category": "Energy & Process",
       "score": 62,
       "sales_angle": "Review process-fluid, transfer, stainless fitting, sealing and maintenance requirements tied to the project or facility expansion.",
       "matched_query": "\"LNG project\""
     },
     {
-      "title": "Trump Brings Up Alaska LNG Project Before Lee and Takaichi - 조선일보",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOa2pWZW40Ml9kYUJLblB0eGgzeFFCdG5jbHMwaUducjlpeE9FWVBVbXZxYkVzU2hEQVFvVkxwLURMdk5OWGw2SmVOeFhqMU96cHFfLTdNY3ZMdzdqRWcyWFllbjFKQTZ3d19DMVhZVDM0RnctWnZLUmhsUFNsSTlmWENEZDk?oc=5",
-      "source": "조선일보",
-      "published_at": "2026-12-15T20:02:13+00:00",
-      "category": "Energy & Process",
-      "score": 62,
-      "sales_angle": "Review process-fluid, transfer, stainless fitting, sealing and maintenance requirements tied to the project or facility expansion.",
-      "matched_query": "\"LNG project\""
-    },
-    {
-      "title": "Trump reiterates push for Alaska LNG project, highlights energy cooperation with S. Korea - Yonhap News Agency",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9DSlFVYmdpeEdjLTY0clRMVjRRLTFobDAzeUZMeko4SVBsVnNFb3RObHhHZ3phQkwxWmZ2bUgxSHBVRE9fbXlfb3FkSURiMGRSVV9hbklqNEpqZw?oc=5",
-      "source": "Yonhap News Agency",
-      "published_at": "2026-12-15T18:42:54+00:00",
+      "title": "Trump reiterates push for Alaska LNG project, highlights energy cooperation with S. Korea - The Korea Times",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZUd0NjhYQzA5NEtVc3dmR2ZJOXY5NnRjZkcycVhnZ19CQ0k1Si0xeEd6clNSOHdYWFo0OVdHZno2bWhSOGZLSFV4Rk54N1VpNXA4dVZvc0lqOHA5NFBEMF9EaHJ5LTFPNzZ0MXdmc3ZKb3FpcVBON0hLUjFOTlp3NVRFMzJVUE9FMmVnRjkyaW10RS1RWXJDM1d4Q0pCNzRuM1JtR0JVUm9RZGhjZkNXcHpHRnFiaVlTOFNMbDlITHk3OVpHVVROYlE0Y9IB0AFBVV95cUxNVDV4RV84ZGxSQXU2VW55eDhSa3lacFFrUVBBT1p5Z195amdnR0hIb1ZGWTk1RjBFRFBjRGloUzFoazdYQ1diWXB6NWNoekx4WmRTaEp5b09hcHhycTJsWHRUbmFSdERWQ19faEh3MEJJTkEzTy13U19NcnhuX1M0V2tvNERneDFrMXJrLXBhd3V1enZzR0IxNjI1VnNzc0FSOHYzT2JOSllrV2tOUFgwckdBM0tWUzJhUUN0Q1ZVbTU4a1dmdkozX1pKcW4wQ1dB?oc=5",
+      "source": "The Korea Times",
+      "published_at": "2026-12-15T22:32:00+00:00",
       "category": "Energy & Process",
       "score": 62,
       "sales_angle": "Review process-fluid, transfer, stainless fitting, sealing and maintenance requirements tied to the project or facility expansion.",
@@ -1000,6 +980,26 @@
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPLXdVT0JLQXlxbG5lNFI0YkRGNGlfVmxWbG9YLXNlN2xBaWRlZ3EtenBLNDB5UEo0TEk5MHRMVnBmWnh2WnpxVFotdzJTQzBMbWZYel85a2Q2UkFUT2hUUTk0QldwSzM1cnlDRk9odFpZT1dib3kzRU9od3Raa2Ffczd1OElFVWNDa3Y2M1gzY0Jrc0VsQVpjMEhwd0UtOC04aWlZcU13ODJIMlZhS0NZ?oc=5",
       "source": "Upstream Online",
       "published_at": "2026-12-14T17:03:18+00:00",
+      "category": "Energy & Process",
+      "score": 62,
+      "sales_angle": "Review process-fluid, transfer, stainless fitting, sealing and maintenance requirements tied to the project or facility expansion.",
+      "matched_query": "\"LNG project\""
+    },
+    {
+      "title": "Trump’s Alaska LNG Project is Heating Up, and That Spells Trouble for BC LNG Projects - EnergyNow",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSm9oRHFta3hMQUZsZGE1SG9lLXJQZGRGSFRFV1lvNmQxNDJFdS1DcWFUUWstQ3lXZFBjQWh1NmdRNXgwWEczTWM3R3NSVHZLUVBBaG92UzVjSjdvNWlhTVFXVlI2MlVHazBWcFRITUdQb0lNTmFzbi1MV2kxVG4tdEpudUhqbm5PdmExMGFJNTJidlVKQk1BTEZVZlNtMEo5YmpTYk1UYUNzSGZTek40SktoZw?oc=5",
+      "source": "EnergyNow",
+      "published_at": "2026-12-14T13:27:35+00:00",
+      "category": "Energy & Process",
+      "score": 62,
+      "sales_angle": "Review process-fluid, transfer, stainless fitting, sealing and maintenance requirements tied to the project or facility expansion.",
+      "matched_query": "\"LNG project\""
+    },
+    {
+      "title": "Ansaldo Energia Gas Turbines For Vietnam LNG Project - Gas Compression Magazine",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZzNfTlNzUFo4ZmRQSm95TlFRSE1Sd2pIYThqaFBFQkpqRnA2NVRoQ2xmazVfdjUycTR4TnpZVkxpckxXT3FRMXZfRi1yTmFzT1NIemw3a3ZkRnZjU3VDUGRKWnZUVjhGN0xsVU9WdEpfV0pEUDRDZXp1TGxXaDdIT01hN2syOUZlSEVQeWl3NXlYWGFjQlV4Z09teXFkeHZ5?oc=5",
+      "source": "Gas Compression Magazine",
+      "published_at": "2026-12-11T07:05:29+00:00",
       "category": "Energy & Process",
       "score": 62,
       "sales_angle": "Review process-fluid, transfer, stainless fitting, sealing and maintenance requirements tied to the project or facility expansion.",
